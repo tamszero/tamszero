@@ -25,3 +25,12 @@ i hope to develop every funny things
 
 </div>
 
+- Majoring Cyber Security in EWHA university
+- Evi$ion 교내 보안 동아리 (2024.09 ~ 2026.03)
+- ECC Backend developer (2025.03 ~ 2025.09)
+  https://github.com/ECC-2025-Summer-Team3/backend
+- Incognito 운영진 환경팀 팀장 (2025.12 ~ 2026.05)
+  https://github.com/Incognito-CTF/incognito-ctf.github.io
+- Swyp Backend developer
+  https://github.com/swyp-2/backend
+- Ewha chain 블록체인 학회 (2026.03 ~ ing)
